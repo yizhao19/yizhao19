@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="55%" stop-color="#12264f"/>
+      <stop offset="100%" stop-color="#0e3b4c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="1040" cy="40" r="170" fill="#38bdf8" opacity="0.14"/>
+  <circle cx="1120" cy="280" r="210" fill="#34d399" opacity="0.12"/>
+  <circle cx="90" cy="300" r="130" fill="#818cf8" opacity="0.14"/>
+  <g stroke="#ffffff" stroke-opacity="0.07">
+    <path d="M0 80 H1200"/><path d="M0 160 H1200"/><path d="M0 240 H1200"/>
+    <path d="M200 0 V320"/><path d="M450 0 V320"/><path d="M700 0 V320"/><path d="M950 0 V320"/>
+  </g>
+  <text x="72" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#7dd3fc" letter-spacing="4">HELLO, I'M</text>
+  <text x="68" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="800" fill="#ffffff">yizhao19</text>
+  <rect x="72" y="192" width="360" height="6" rx="3" fill="url(#accent)"/>
+  <text x="72" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="31" fill="#dbeafe">Java Full-Stack · AI Agent · Big Data</text>
+  <text x="72" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#93c5fd">Building reliable systems, not just demos.</text>
+  <g font-family="Consolas, monospace" font-size="24" fill="#a5f3fc">
+    <text x="880" y="132">&lt;/&gt;</text>
+    <text x="930" y="190">{ AI }</text>
+    <text x="870" y="248">data → insight</text>
+  </g>
+</svg>
