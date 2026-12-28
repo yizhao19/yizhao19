@@ -97,12 +97,12 @@ flowchart LR
 
 | 优先级 | 计划仓库 | 解决什么问题 | 状态 |
 |---|---|---|---|
-| P0 | `agent-toolkit-java` | Java 侧 Agent 工具注册、参数抽取、权限校验、调用审计与限流 | 🌱 沉淀中 |
+| P0 | [agent-toolkit-java](https://github.com/yizhao19/agent-toolkit-java) | Java 侧 Agent 工具注册、参数校验、权限控制、调用审计与限流 | ✅ 已上线 |
 | P0 | `rag-playbook` | 文档切片、混合召回、引用溯源、SSE 流式输出的完整实践 | 🌱 沉淀中 |
 | P1 | `spring-vue-starter` | Spring Boot + Vue 3 脚手架：鉴权、部署与质量治理开箱即用 | 🌱 沉淀中 |
 | P1 | `data-viz-kit` | 指标接口设计与 ECharts 图表组件封装 | 🌱 沉淀中 |
 
-> 仓库上线后，这里会换成带 Star、演示和文档的真实链接。
+> 已上线仓库带完整文档、示例与测试；其余方向按优先级逐步兑现。
 
 ## 🔭 Now / Next / Later
 
