@@ -1,18 +1,18 @@
 <img src="./assets/banner.svg" alt="yizhao19" width="100%"/>
 
-计算机科学与技术本科在读（2027 届）。做 Java 全栈系统，也把 AI Agent 和 RAG 做成能跑、能测、能交付的工程。
+计算机科学与技术本科在读（2027 届）。我做三类事：**把 AI 接进业务系统并管住它、把业务系统快速搭起来并交付、把数据做成可信的实时指标。**
 
-## 项目
+## 项目：解决什么问题
 
-| 项目 | 做什么 | 技术 |
+| 项目 | 解决的问题 | 效果证据 |
 |---|---|---|
-| **[agent-toolkit-java](https://github.com/yizhao19/agent-toolkit-java)** | Agent 工具调用的权限校验、调用审计与限流 | Java 17 · JUnit 5 |
-| **[rag-playbook](https://github.com/yizhao19/rag-playbook)** | 文档切片、BM25 + 向量混合召回、引用溯源、SSE 流式输出 | Python · 零依赖 |
-| **[spring-vue-starter](https://github.com/yizhao19/spring-vue-starter)** | 全栈脚手架：JWT 鉴权、统一响应、Docker 一键部署 | Spring Boot 3 · Vue 3 |
-| **[stream-metrics-pipeline](https://github.com/yizhao19/stream-metrics-pipeline)** | 实时指标管道：事件时间窗口聚合、水位线、迟到事件处理 | Python · Kafka / Flink 语义 |
-| **[data-viz-kit](https://github.com/yizhao19/data-viz-kit)** | 指标卡、趋势图、排行榜组件与指标接口约定 | Vue 3 · ECharts |
+| **[agent-toolkit-java](https://github.com/yizhao19/agent-toolkit-java)** | 大模型调用业务工具时越权、刷接口、出事查不到 | 权限/限流/审计统一入口，CI 自动验证 |
+| **[rag-playbook](https://github.com/yizhao19/rag-playbook)** | 知识库问答编造答案、召回不全、来源不可核查 | 混合召回+引用溯源，评估集 Recall@5 = 1.0 |
+| **[spring-vue-starter](https://github.com/yizhao19/spring-vue-starter)** | 新系统重复搭鉴权、权限、部署，拖慢上线 | JWT+RBAC+数据库用户，Docker 一键部署，前后端 CI |
+| **[stream-metrics-pipeline](https://github.com/yizhao19/stream-metrics-pipeline)** | 实时指标因事件乱序、迟到而不准 | 事件时间窗口+水位线，乱序归窗、迟到计数 |
+| **[data-viz-kit](https://github.com/yizhao19/data-viz-kit)** | 数据大屏重复开发、口径不一 | 指标卡/趋势/排行/地图组件，统一接口约定 |
 
-每个仓库都有完整文档、可运行示例和测试；Java 项目带 CI，提交即验证。
+每个仓库的 README 都写清了业务场景、方案与效果，代码有示例、有测试。
 
 ## 技术栈
 
