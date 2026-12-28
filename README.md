@@ -6,8 +6,9 @@
 
 ![Focus](https://img.shields.io/badge/Focus-AI%20Agent%20Engineering-818cf8?style=flat-square)
 ![Status](https://img.shields.io/badge/Open%20to-Collaboration-34d399?style=flat-square)
+![Class](https://img.shields.io/badge/Class%20of-2027-38bdf8?style=flat-square)
 
-**计算机科学与技术本科在读（2027 届）** · 专注把 AI 能力做成可运行、可验证的工程系统
+**计算机科学与技术本科在读（2027 届）** · 不只是调 API，专注把 AI 能力做成可运行、可验证、可交付的工程系统
 
 </div>
 
@@ -25,6 +26,16 @@ focus:
   - System Quality & Delivery
 motto: Building reliable systems, not just demos.
 ```
+
+## ⚡ 我的差异化
+
+大多数学生项目停留在「能跑的 Demo」。我刻意把三件事一起做，这也是我后续每个开源仓库的共同标准：
+
+| 维度 | 我怎么做 | 带来的价值 |
+|---|---|---|
+| **AI 落地** | Agent 工具调用有权限校验、调用审计与限流；RAG 有混合召回与引用溯源 | 结果可信、可追溯，而不是黑盒输出 |
+| **系统交付** | Spring Boot + Vue 3 全栈，Docker Compose 一键部署 | 从需求到上线独立闭环 |
+| **质量治理** | 自动化测试、E2E 回归、性能与依赖漏洞治理 | 项目可维护、可验证，经得起评审 |
 
 ## 🧭 What I Can Do
 
@@ -51,6 +62,18 @@ motto: Building reliable systems, not just demos.
   </tr>
 </table>
 
+## 🗺️ 能力全景
+
+```mermaid
+flowchart LR
+    A[业务需求] --> B[Spring Boot 后端]
+    B --> C[AI Agent / RAG]
+    B --> D[Vue 3 前端]
+    E[Kafka / Flink 数据链路] --> B
+    B --> F[测试 · 审计 · 部署]
+    F --> G[可交付系统]
+```
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -68,22 +91,31 @@ motto: Building reliable systems, not just demos.
 | **大数据** | Flink · Kafka · Hive · HBase · Redis · ClickHouse |
 | **工程** | Docker Compose · Git · Linux · Maven · Nginx |
 
-## 🌱 Open Source & Skills
+## 🌱 Open Source Roadmap
 
-这个账号用于沉淀可公开复用的工程实践，正在逐步沉淀：
+这个账号用于沉淀可公开复用的工程实践。每个仓库都按同一套交付标准建设：**可运行示例 · 架构说明 · 自动化测试 · Docker 一键启动 · 中文文档**。
 
-| 方向 | 内容 | 状态 |
-|---|---|---|
-| **Agent 工程模板** | 工具注册、参数抽取、权限校验、调用审计与限流 | 🌱 沉淀中 |
-| **RAG 实践方案** | 文档切片、混合召回、引用溯源、流式输出 | 🌱 沉淀中 |
-| **全栈脚手架** | Spring Boot + Vue 3 项目结构、鉴权、部署与质量治理 | 🌱 沉淀中 |
-| **数据可视化模板** | 指标接口设计与 ECharts 图表组件封装 | 🌱 沉淀中 |
+| 优先级 | 计划仓库 | 解决什么问题 | 状态 |
+|---|---|---|---|
+| P0 | `agent-toolkit-java` | Java 侧 Agent 工具注册、参数抽取、权限校验、调用审计与限流 | 🌱 沉淀中 |
+| P0 | `rag-playbook` | 文档切片、混合召回、引用溯源、SSE 流式输出的完整实践 | 🌱 沉淀中 |
+| P1 | `spring-vue-starter` | Spring Boot + Vue 3 脚手架：鉴权、部署与质量治理开箱即用 | 🌱 沉淀中 |
+| P1 | `data-viz-kit` | 指标接口设计与 ECharts 图表组件封装 | 🌱 沉淀中 |
 
-## 🔭 Currently Exploring
+> 仓库上线后，这里会换成带 Star、演示和文档的真实链接。
 
-- AI Agent 在业务系统中的工程化落地
-- Java 微服务架构与系统质量治理
-- 实时数据处理与数据可视化
+## 🔭 Now / Next / Later
+
+- **Now**：AI Agent 在业务系统中的工程化落地
+- **Next**：把 Agent 与 RAG 实践沉淀为可复用的开源 Skill
+- **Later**：Java 微服务架构、实时数据处理与可视化的体系化分享
+
+## 🤝 适合找我聊什么
+
+- AI Agent / RAG 应用的工程化落地思路
+- Java 全栈系统的架构与质量治理
+- 实时数据链路与数据可视化方案
+- 开源项目合作与技术交流
 
 ---
 
@@ -91,6 +123,6 @@ motto: Building reliable systems, not just demos.
 
 **欢迎通过 GitHub 与我交流技术问题与项目合作** 🤝
 
-<sub>Thanks for visiting · yizhao19</sub>
+<sub>Thanks for visiting · yizhao19 · Building reliable systems, not just demos.</sub>
 
 </div>
