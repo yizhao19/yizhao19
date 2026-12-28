@@ -4,7 +4,6 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=yizhao19&style=flat-square&color=38bdf8&label=Profile+Views)
 ![Focus](https://img.shields.io/badge/Focus-AI%20Agent%20Engineering-818cf8?style=flat-square)
 ![Status](https://img.shields.io/badge/Open%20to-Collaboration-34d399?style=flat-square)
 
@@ -71,14 +70,14 @@ motto: Building reliable systems, not just demos.
 
 ## 🌱 Open Source & Skills
 
-这个账号用于沉淀可公开复用的工程实践，正在逐步建设：
+这个账号用于沉淀可公开复用的工程实践，正在逐步沉淀：
 
 | 方向 | 内容 | 状态 |
 |---|---|---|
-| **Agent 工程模板** | 工具注册、参数抽取、权限校验、调用审计与限流 | 🚧 建设中 |
-| **RAG 实践方案** | 文档切片、混合召回、引用溯源、流式输出 | 🚧 建设中 |
-| **全栈脚手架** | Spring Boot + Vue 3 项目结构、鉴权、部署与质量治理 | 🚧 建设中 |
-| **数据可视化模板** | 指标接口设计与 ECharts 图表组件封装 | 🚧 建设中 |
+| **Agent 工程模板** | 工具注册、参数抽取、权限校验、调用审计与限流 | 🌱 沉淀中 |
+| **RAG 实践方案** | 文档切片、混合召回、引用溯源、流式输出 | 🌱 沉淀中 |
+| **全栈脚手架** | Spring Boot + Vue 3 项目结构、鉴权、部署与质量治理 | 🌱 沉淀中 |
+| **数据可视化模板** | 指标接口设计与 ECharts 图表组件封装 | 🌱 沉淀中 |
 
 ## 🔭 Currently Exploring
 
