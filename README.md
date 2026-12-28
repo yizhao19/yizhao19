@@ -100,9 +100,9 @@ flowchart LR
 | P0 | [agent-toolkit-java](https://github.com/yizhao19/agent-toolkit-java) | Java 侧 Agent 工具注册、参数校验、权限控制、调用审计与限流 | ✅ 已上线 |
 | P0 | [rag-playbook](https://github.com/yizhao19/rag-playbook) | 文档切片、BM25 + 向量混合召回、引用溯源、SSE 流式输出 | ✅ 已上线 |
 | P1 | [spring-vue-starter](https://github.com/yizhao19/spring-vue-starter) | Spring Boot + Vue 3 脚手架：JWT 鉴权、统一响应、Docker 一键部署 | ✅ 已上线 |
-| P1 | `data-viz-kit` | 指标接口设计与 ECharts 图表组件封装 | 🌱 沉淀中 |
+| P1 | [data-viz-kit](https://github.com/yizhao19/data-viz-kit) | 指标接口约定与 ECharts 图表组件封装：指标卡、趋势图、排行榜 | ✅ 已上线 |
 
-> 已上线仓库带完整文档、示例与测试；其余方向按优先级逐步兑现。
+> 四个方向均已上线，每个仓库带完整文档、示例与测试，后续按各自路线图迭代。
 
 ## 🔭 Now / Next / Later
 
