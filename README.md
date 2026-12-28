@@ -1,6 +1,6 @@
 <img src="./assets/banner.svg" alt="yizhao19" width="100%"/>
 
-计算机科学与技术本科在读（2027 届）。做 Java 全栈系统，也把 AI Agent 和 RAG 做成能跑、能测、能交付的工程，而不是 Demo。
+计算机科学与技术本科在读（2027 届）。做 Java 全栈系统，也把 AI Agent 和 RAG 做成能跑、能测、能交付的工程。
 
 ## 项目
 
