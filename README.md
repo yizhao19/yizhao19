@@ -6,6 +6,7 @@
 
 | 项目 | 解决的问题 | 效果证据 |
 |---|---|---|
+| **[ai-ops-console](https://yizhao19.github.io/ai-ops-console/)** | 完整产品演示：大屏、知识库问答、Agent 治理、实时指标一体 | 在线可访问，点开即用 |
 | **[agent-toolkit-java](https://github.com/yizhao19/agent-toolkit-java)** | 大模型调用业务工具时越权、刷接口、出事查不到 | 权限/限流/审计统一入口，CI 自动验证 |
 | **[rag-playbook](https://github.com/yizhao19/rag-playbook)** | 知识库问答编造答案、召回不全、来源不可核查 | 混合召回+引用溯源，评估集 Recall@5 = 1.0 |
 | **[spring-vue-starter](https://github.com/yizhao19/spring-vue-starter)** | 新系统重复搭鉴权、权限、部署，拖慢上线 | JWT+RBAC+数据库用户，Docker 一键部署，前后端 CI |
